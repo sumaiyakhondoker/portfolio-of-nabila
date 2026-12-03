@@ -74,15 +74,17 @@ export function Projects() {
                   )}
                 </ul>
 
-                <Button asChild className="mt-6 w-full">
-                  <Link
-                    href={`/projects/${project.slug}`}
-                    aria-label={`View details for ${project.name}`}
-                  >
-                    View Details
-                    <ArrowUpRight aria-hidden="true" />
-                  </Link>
-                </Button>
+                <div className="mt-auto pt-6">
+                  <Button asChild className="w-full">
+                    <Link
+                      href={`/projects/${project.slug}`}
+                      aria-label={`View details for ${project.name}`}
+                    >
+                      View Details
+                      <ArrowUpRight aria-hidden="true" />
+                    </Link>
+                  </Button>
+                </div>
               </div>
             </article>
           ))}
