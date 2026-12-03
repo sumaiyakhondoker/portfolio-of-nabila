@@ -53,14 +53,15 @@ export const projects: Project[] = [
     shortDescription:
       "A full-stack electricity management platform with role-based dashboards, outage reporting, load-shedding schedules, and billing.",
     detailedDescription:
-      "GridLine supports role-specific dashboards, load-shedding schedules, outage reports and repairs, bill generation, and Stripe Checkout in test mode.",
+      "GridLine is a full-stack electricity management platform connecting administrators, customers, and technicians through dedicated role-based dashboards. It supports distribution infrastructure management, load shedding schedules, outage reporting, repair tracking, electricity billing, and Stripe test-mode payments.",
     screenshot: "/images/projects/gridline.webp",
     screenshotAlt: "GridLine electricity management platform screenshot",
     mainFeatures: [
-      "Role-specific dashboards",
-      "Load-shedding schedules",
-      "Outage reports and repair tracking",
-      "Bill generation with Stripe Checkout in test mode",
+      "Role-based dashboards for administrators, customers, and technicians",
+      "Electricity distribution infrastructure management",
+      "Load shedding schedules",
+      "Outage reporting and repair tracking",
+      "Electricity billing with Stripe test-mode payments",
     ],
     technologies: [
       "Next.js",
@@ -81,10 +82,18 @@ export const projects: Project[] = [
       "Stripe",
       "Vercel",
     ],
-    liveUrl: null,
-    frontendRepositoryUrl: null,
-    challenges: null,
-    futureImprovements: null,
+    liveUrl: "https://load-shedding-frontend-assignment-7.vercel.app/",
+    frontendRepositoryUrl:
+      "https://github.com/sumaiyakhondoker/Load-shedding-and-power-management-frontend",
+    challenges: [
+      "Synchronizing Stripe payment verification with electricity bill status in the database.",
+    ],
+    futureImprovements: [
+      "Real-time outage and restoration notifications",
+      "Interactive electricity distribution maps",
+      "Advanced electricity consumption analytics",
+      "Improved payment reconciliation",
+    ],
   },
   {
     slug: "rentnest",
@@ -92,10 +101,17 @@ export const projects: Project[] = [
     shortDescription:
       "A full-stack rental platform for tenants, landlords, and administrators.",
     detailedDescription:
-      "A full-stack rental platform for tenants, landlords, and administrators.",
+      "RentNest connects tenants and landlords through a full-stack rental property management platform. Tenants can discover properties, submit rental requests, make payments, and leave rental reviews. Landlords manage listings and rental applications, while administrators oversee platform activities.",
     screenshot: "/images/projects/rentnest.webp",
     screenshotAlt: "RentNest rental platform screenshot",
-    mainFeatures: null,
+    mainFeatures: [
+      "Property search, filtering, and discovery",
+      "Role-based dashboards",
+      "Property listing management",
+      "Rental request approval and rejection",
+      "Stripe payment integration",
+      "User management and rental reviews",
+    ],
     technologies: [
       "Next.js",
       "React",
@@ -113,10 +129,19 @@ export const projects: Project[] = [
       "Stripe",
       "Vercel",
     ],
-    liveUrl: null,
-    frontendRepositoryUrl: null,
-    challenges: null,
-    futureImprovements: null,
+    liveUrl: "https://rent-nest-frontend-nine.vercel.app/",
+    frontendRepositoryUrl:
+      "https://github.com/sumaiyakhondoker/RentNest-Frontend",
+    challenges: [
+      "Implementing JWT-based authentication and managing role-based access for tenants, landlords, and administrators.",
+      "Coordinating the rental request, approval, and payment workflow while maintaining consistent data between the frontend and backend.",
+    ],
+    futureImprovements: [
+      "Direct messaging between tenants and landlords",
+      "Map-based property search",
+      "Favourite properties and saved searches",
+      "Rental request notifications",
+    ],
   },
   {
     slug: "dragon-news",
@@ -124,7 +149,7 @@ export const projects: Project[] = [
     shortDescription:
       "A React news portal with article categories, article details, and Firebase authentication with social sign-in.",
     detailedDescription:
-      "The Dragon News is a React news portal featuring categorized articles, article detail pages, and Firebase authentication with social sign-in.",
+      "A React-based news portal that allows users to browse categorized news articles, read article details, and authenticate through Firebase. This project represents an earlier stage of my frontend development journey.",
     screenshot: "/images/projects/dragon-news.webp",
     screenshotAlt: "The Dragon News news portal screenshot",
     mainFeatures: [
@@ -143,9 +168,18 @@ export const projects: Project[] = [
       "Vite",
       "React Icons",
     ],
-    liveUrl: null,
-    frontendRepositoryUrl: null,
-    challenges: null,
-    futureImprovements: null,
+    liveUrl: "https://react-dragon-news-practi-99778.web.app/",
+    frontendRepositoryUrl:
+      "https://github.com/sumaiyakhondoker/react-dragon-news-auth-practice-project",
+    challenges: [
+      "Integrating Firebase authentication with React Router, managing authentication state, and protecting private routes.",
+      "Ensuring a smooth login and registration experience while maintaining a responsive news layout.",
+    ],
+    futureImprovements: [
+      "Integration with a live news API",
+      "Advanced article search and filtering",
+      "Bookmarking and saved articles",
+      "Improved accessibility and responsive design",
+    ],
   },
 ];
