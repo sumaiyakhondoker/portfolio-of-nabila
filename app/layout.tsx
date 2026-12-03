@@ -22,10 +22,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${chakraPetch.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col">
-        <Navbar />
-        {children}
-        <Footer />
+      <body className="relative flex min-h-full flex-col">
+        <div aria-hidden="true" className="cosmic-background" />
+        <div className="relative z-10 flex min-h-full flex-1 flex-col">
+          <Navbar />
+          {children}
+          <Footer />
+        </div>
       </body>
     </html>
   );

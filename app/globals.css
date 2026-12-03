@@ -158,3 +158,72 @@
   opacity: 0.4;
   pointer-events: none;
 }
+
+.cosmic-background {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      ellipse at 9% 8%,
+      color-mix(in srgb, var(--blue-glow) 42%, transparent),
+      transparent 42%
+    ),
+    radial-gradient(
+      ellipse at 92% 94%,
+      color-mix(in srgb, var(--purple-glow) 46%, transparent),
+      transparent 43%
+    );
+}
+
+.cosmic-background::before {
+  position: absolute;
+  inset: -1%;
+  content: "";
+  opacity: 0.3;
+  background:
+    radial-gradient(circle at 7% 14%, var(--particle) 0 0.8px, transparent 1.9px),
+    radial-gradient(circle at 16% 53%, color-mix(in srgb, var(--particle) 72%, transparent) 0 1.4px, transparent 2.7px),
+    radial-gradient(circle at 29% 24%, color-mix(in srgb, var(--particle) 56%, transparent) 0 1px, transparent 2px),
+    radial-gradient(circle at 42% 76%, var(--particle) 0 1.7px, transparent 3px),
+    radial-gradient(circle at 54% 12%, color-mix(in srgb, var(--particle) 64%, transparent) 0 1.1px, transparent 2.2px),
+    radial-gradient(circle at 66% 47%, var(--particle) 0 0.8px, transparent 1.8px),
+    radial-gradient(circle at 84% 21%, color-mix(in srgb, var(--particle) 75%, transparent) 0 1.5px, transparent 2.8px),
+    radial-gradient(circle at 93% 63%, var(--particle) 0 1px, transparent 2px),
+    radial-gradient(circle at 23% 86%, color-mix(in srgb, var(--particle) 58%, transparent) 0 1.8px, transparent 3px),
+    radial-gradient(circle at 37% 42%, var(--particle) 0 0.9px, transparent 1.9px),
+    radial-gradient(circle at 58% 82%, color-mix(in srgb, var(--particle) 70%, transparent) 0 1.2px, transparent 2.4px),
+    radial-gradient(circle at 75% 69%, var(--particle) 0 1.6px, transparent 2.9px),
+    radial-gradient(circle at 5% 72%, color-mix(in srgb, var(--particle) 62%, transparent) 0 1px, transparent 2.1px),
+    radial-gradient(circle at 12% 34%, var(--particle) 0 1.3px, transparent 2.6px),
+    radial-gradient(circle at 48% 32%, color-mix(in srgb, var(--particle) 78%, transparent) 0 0.8px, transparent 1.8px),
+    radial-gradient(circle at 79% 92%, var(--particle) 0 1.1px, transparent 2.2px),
+    radial-gradient(circle at 96% 13%, color-mix(in srgb, var(--particle) 54%, transparent) 0 1.7px, transparent 3px),
+    radial-gradient(circle at 68% 8%, var(--particle) 0 1px, transparent 2px);
+  animation: cosmic-drift 90s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes cosmic-drift {
+  from {
+    transform: translate3d(-0.2%, 0.1%, 0);
+  }
+  to {
+    transform: translate3d(0.35%, -0.4%, 0);
+  }
+}
+
+@media (max-width: 640px) {
+  .cosmic-background::before {
+    opacity: 0.22;
+    animation-duration: 120s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cosmic-background::before {
+    animation: none;
+  }
+}
