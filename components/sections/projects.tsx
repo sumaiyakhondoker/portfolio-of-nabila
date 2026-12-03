@@ -10,7 +10,7 @@ export function Projects() {
     <section
       id="projects"
       aria-labelledby="projects-title"
-      className="px-6 py-24 sm:px-8 sm:py-28"
+      className="px-6 py-10 sm:px-8 md:py-16"
     >
       <div className="mx-auto max-w-6xl">
         <p className="text-sm font-semibold tracking-[0.18em] text-primary">
