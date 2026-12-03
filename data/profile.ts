@@ -19,10 +19,10 @@ export const profile: Profile = {
     "I enjoy turning ideas into responsive, user-friendly web applications through clean code and thoughtful design.",
   portraitSrc: "/images/profile.png",
   resumePath: "/resume.pdf",
-  phone: null,
+  phone: "+8801516604526",
   socialLinks: {
     github: "https://github.com/sumaiyakhondoker/",
     linkedin: "https://www.linkedin.com/in/sumaiya-khondoker-nabila/",
-    email: null,
+    email: "8umaiyakhondoker@gmail.com",
   },
 };

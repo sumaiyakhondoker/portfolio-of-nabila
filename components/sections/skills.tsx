@@ -42,13 +42,21 @@ export function Skills() {
                     key={skill.name}
                     className="flex min-h-24 flex-col items-center justify-center gap-2 rounded-lg px-3 py-4 text-center transition-colors hover:bg-card/70"
                   >
-                    <Image
-                      src={skill.iconPath}
-                      alt=""
-                      width={40}
-                      height={40}
-                      className="size-10 object-contain brightness-0 invert"
-                    />
+                    <span
+                      className={`flex size-10 items-center justify-center ${
+                        skill.iconSurface === "light"
+                          ? "rounded-full bg-foreground p-1"
+                          : ""
+                      }`}
+                    >
+                      <Image
+                        src={skill.iconPath}
+                        alt=""
+                        width={40}
+                        height={40}
+                        className="size-full object-contain"
+                      />
+                    </span>
                     <span className="text-sm text-foreground">{skill.name}</span>
                   </li>
                 ))}
