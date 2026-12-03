@@ -148,3 +148,13 @@
     }
   }
 }
+
+.hero-portrait-glow {
+  position: absolute;
+  inset: 12%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, var(--blue-glow), transparent 70%);
+  filter: blur(2rem);
+  opacity: 0.4;
+  pointer-events: none;
+}
